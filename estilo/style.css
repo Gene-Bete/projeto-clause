@@ -1,0 +1,376 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f5f5ef;
+    color: #111;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+
+.logo h2 {
+    font-size: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #111;
+    margin: 0 15px;
+    font-size: 15px;
+}
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.login {
+    text-decoration: none;
+    color: black;
+}
+
+.header-buttons button {
+    background: #0f3d2e;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-content {
+    margin: auto;
+}
+
+.mini-title {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #0f3d2e;
+}
+
+.hero h1 {
+    font-size: 70px;
+    line-height: 1.1;
+    font-weight: bold;
+    margin: auto;
+    margin-bottom: 25px;
+    color: #0b1d17;
+}
+
+.hero h1 span {
+    position: relative;
+}
+
+.hero h1 span::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 5px;
+    width: 100%;
+    height: 10px;
+    background: #e5ff4f;
+    z-index: -1;
+}
+
+.hero p {
+    color: gray;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    
+}
+
+.green-btn {
+    background:#0f3d2e ;
+    color: white;
+    padding: 15px 30px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+.white-btn {
+    background: #0f3d2e;
+    color: white;
+    padding: 15px 30px;
+    cursor: pointer;
+    border-radius: 12px;
+}
+
+#user {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.user1 {
+    top: 100px;
+    left: 120px;
+}
+
+.user2 {
+    top: 120px;
+    right: 120px;
+}
+
+.user3 {
+    bottom: 120px;
+    left: 200px;
+}
+
+.user4 {
+    bottom: 120px;
+    right: 200px;
+}
+
+.companies {
+    padding: 50px 80px;
+    text-align: center;
+}
+
+.companies p {
+    margin-bottom: 30px;
+    color: gray;
+}
+
+.companies-logos {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.companies-logos h3 {
+    color: #444;
+}
+
+.features {
+    padding: 80PX;
+}
+
+.title {
+    text-align: center;
+}
+
+.title h2 {
+    font-size: 38px;
+}
+
+.title p {
+    margin-top: 15px;
+    color: #666;
+}
+
+.cards {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    min-height: 220px;
+}
+
+.big {
+    grid-column: span 2;
+
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.integration {
+    background: #12392f;
+    color: white;
+    margin: 80px;
+    border-radius: 20px;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.integration h2 {
+    font-size: 42px;
+}
+
+.integration p {
+    margin-top: 15px;
+    color: #DDD;
+}
+
+.mini-integra {
+    background: #0b1d17;
+    padding: 10px;
+    border-radius: 20px;
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #e1ebe8;
+}
+
+.apps {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    width: 100%;
+    align-items: center;
+}
+
+.app_section_1 {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin-left: 30px;
+}
+
+.app_section_2 {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin-right: 30px;
+}
+
+.app_section_1 div {
+    background-color: red;
+    border: 3px solid white;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app_section_2 div {
+    background-color: red;
+    border: 3px solid white;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+.testimonial {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.testimonial h2 {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.5;
+    color: #15322b;
+
+}
+
+.testimonial h3 {
+    margin-top: 20px;
+    color: #15322b;
+}
+
+.testimonial p {
+    margin-top: 10px;
+    color: #777;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 60px 20px;
+    background: white;
+}
+
+.stats h3 {
+    font-size: 40px;
+    color: #15322b;
+}
+
+.stats p {
+    color: #666;
+    margin-top: 10px;
+}
+
+footer {
+    background: #071f1a;
+    color: white;
+    margin-top: 80px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-top h2 {
+    max-width: 500px;
+}
+
+.footer-buttons {
+    display: flex;
+    gap: 15px;
+    
+}
+.footer-buttons button{
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 80px;
+    flex-wrap: wrap;
+}
+
+.footer-content h4 {
+    margin-bottom: 15px;
+}
+
+.footer-content p {
+    margin-bottom: 10px;
+    color: #bbb;
+}
